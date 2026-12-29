@@ -6,3 +6,4 @@ def subtract(a, b):
 
 print("Wynik dodawania:", add(5, 3))
 print("Wynik odejmowania:", subtract(10, 4))
+print("Wynik mnożenia:", multiply(6, 8))
